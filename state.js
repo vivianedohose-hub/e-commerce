@@ -4,7 +4,7 @@
 const KEY='emv_state_v1';
 const CFG=window.EMV_CONFIG={
   paystackKey:'pk_test_xxxxxxxx',            // put your Paystack PUBLIC key here (demo mode runs while it contains "xxxx")
-  whatsapp:'2348030000099',                   // international format, no +
+  whatsapp:'2349056094332',                   // international format, no +
   bank:{name:'Emevine Perfumes Ltd',bank:'Your Bank Plc',acct:'0123456789'},
   freeShipAbove:100000,
   zones:{'Lagos Mainland':2500,'Lagos Island':3500,'Abuja / Port Harcourt':5500,'Other States':7000},
