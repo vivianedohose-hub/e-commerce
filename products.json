@@ -290,5 +290,33 @@
     "expiry": "2028-10",
     "stock": 0,
     "low": 25
+  },
+  {
+    "name": "Gold",
+    "cat": "Perfumes",
+    "size": "50ml",
+    "family": "Woody",
+    "vibe": "Unisex",
+    "color": "#000066",
+    "notes": {
+      "top": [
+        "Vanilla"
+      ],
+      "heart": [
+        "Jasmine"
+      ],
+      "base": [
+        "Coffee-Bean"
+      ]
+    },
+    "longevity": 7,
+    "sillage": 6,
+    "batch": "",
+    "expiry": "",
+    "stock": 200,
+    "low": 10,
+    "price": 15000,
+    "id": "P11",
+    "img": "/images/products/P11-gold-5deac6ab.webp"
   }
 ]
